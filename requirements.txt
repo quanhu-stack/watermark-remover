@@ -1,0 +1,7 @@
+opencv-python>=4.8.0
+numpy>=1.24.0
+Pillow>=10.0.0
+gradio>=4.20.0
+
+# Optional — uncomment for AI-powered LaMa inpainting
+# simple-lama-inpainting>=0.1.1
